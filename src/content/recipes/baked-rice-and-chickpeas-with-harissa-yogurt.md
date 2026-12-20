@@ -2,7 +2,7 @@
 title: Baked Rice and Chickpeas With Harissa Yogurt
 description: Jasmine rice and chickpeas baked in spiced broth with preserved lemon, sun-dried tomatoes, and mint, served with a spicy Greek yogurt.
 image: /images/baked-rice-and-chickpeas-with-harissa-yogurt.jpg
-imageAlt: A baking dish of rice and chickpeas topped with harissa yogurt and fresh mint
+imageAlt: A bowl of baked rice and chickpeas topped with harissa yogurt and fresh mint
 category: Dinner
 tags:
   - chickpeas

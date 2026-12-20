@@ -1,0 +1,6 @@
+Asset: public/images/baked-rice-and-chickpeas-with-harissa-yogurt.jpg
+Generated with the built-in image generation tool.
+Illustrative recipe photograph; not a photograph of a tested dish.
+
+Prompt:
+Create one photorealistic landscape 3:2 hero image for a home family recipe website, no lettering. The dish is baked jasmine rice and chickpeas with harissa yogurt. Show a rustic rectangular cream ceramic baking dish with recognizable fluffy pale-golden separate long jasmine rice grains, plenty of whole chickpeas and small dark-red pieces of sun-dried tomato, a few almond flakes and torn fresh mint. A serving has been scooped out into an understated shallow bowl in the foreground, with a spoonful of softly orange-pink harissa Greek yogurt and torn mint. A little olive oil sheen. Natural soft side window light, warm-neutral linen and matte stone table, intimate realistic home-cooking photography viewed from 45 degrees. Sharp food texture, restrained styling, no other dishes, no text, no borders.
