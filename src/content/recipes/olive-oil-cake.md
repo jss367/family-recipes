@@ -35,8 +35,8 @@ ingredients:
 
 1. Preheat the oven to 350°F and oil a 9-inch round cake pan.
 2. Whisk together the **flour**, **sugar**, **baking powder**, **baking soda**, and **salt** in a large bowl.
-3. Make a well in the center and add the **olive oil**, **yogurt**, and **eggs**. Whisk to combine.
-4. Stir in the **lemon juice** and **zest** until the batter is smooth with no lumps.
+3. Make a well in the center and add the **olive oil**, **yogurt**{yogurt:1}, and **eggs**. Whisk to combine.
+4. Stir in the **lemon juice** and **zest**{lemon:2} until the batter is smooth with no lumps.
 5. Pour the batter into the prepared pan and bake for 30 to 35 minutes, until a toothpick inserted in the center comes out clean.
 6. Let cool for at least 10 minutes before slicing. Serve with a dollop of Greek yogurt and fresh **raspberries**, if desired.
 

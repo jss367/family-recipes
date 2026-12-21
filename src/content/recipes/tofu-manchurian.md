@@ -33,7 +33,7 @@ ingredients:
 
 ## Method
 
-1. Roughly chop the **bell peppers**, **carrot**, and **red onion**.
+1. Roughly chop the **red bell pepper**, **green bell pepper**, **carrot**, and **red onion**.
 2. Pat the **tofu** dry and cut it into bite-sized cubes.
 3. Whisk together the **soy sauce**, **rice vinegar**, **oyster sauce**, and **potato starch** to make the sauce.
 4. Heat the **avocado oil** in a nonstick pan over medium heat.

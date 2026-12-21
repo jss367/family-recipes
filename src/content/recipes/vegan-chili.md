@@ -51,11 +51,11 @@ ingredients:
 
 ## Method
 
-1. Heat the **olive oil** in a Dutch oven over medium-high heat. Add the **onion** with a pinch of **salt** and cook until deeply golden, about 10 minutes.
+1. Heat the **olive oil** in a Dutch oven over medium-high heat. Add the **onion** with a pinch of salt and cook until deeply golden, about 10 minutes.
 2. Add the **garlic**, **jalapeños**, and **tomato paste** and cook for 2 to 3 minutes, until the tomato paste darkens.
 3. Stir in the **chili powder**, **cumin**, **smoked paprika**, and **oregano** and cook, stirring vigorously, for 30 seconds.
-4. Deglaze the pot with the **red wine**, scraping up any browned bits from the bottom.
-5. Pour in the **water** and stir in the **vegetable base** until it dissolves. Add the **pinto beans**, **navy beans**, **chipotle peppers** and **adobo sauce**, **bay leaves**, salt, **pepper**, **cocoa powder**, **maple syrup**, and **tamari**.
+4. Deglaze the pot with the **red wine**{red wine:1}, scraping up any browned bits from the bottom.
+5. Pour in the **water** and stir in the **vegetable base** until it dissolves. Add the **pinto beans**, **navy beans**, **chipotle peppers** and **adobo sauce**{=1 tbsp}, **bay leaves**, **salt** (less the pinch used earlier), **pepper**, **cocoa powder**, **maple syrup**, and **tamari**.
 6. Crush the **tomatoes** by hand and add them along with their juices. Bring to a boil, then reduce to a gentle simmer.
 7. Simmer uncovered for about 1 1/2 hours, stirring every 10 minutes, until thick and velvety. Remove the bay leaves.
 8. If using, stir in the **masa harina** and simmer 3 minutes more to thicken further.

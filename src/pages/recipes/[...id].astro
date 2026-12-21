@@ -1,7 +1,8 @@
 ---
 import { ArrowLeft, Clock, Printer, Users } from '@lucide/astro';
-import { getCollection, render } from 'astro:content';
+import { getCollection } from 'astro:content';
 import CookMode from '../../components/CookMode.astro';
+import { methodHtml } from '../../lib/method';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 
 export async function getStaticPaths() {
@@ -10,7 +11,8 @@ export async function getStaticPaths() {
 }
 
 const { recipe } = Astro.props;
-const { Content } = await render(recipe);
+if (!recipe.rendered) throw new Error(`Missing directions for ${recipe.id}`);
+const method = methodHtml(recipe.rendered.html, recipe.data.ingredients);
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const totalTime = recipe.data.prepTime + recipe.data.cookTime;
 const cookLabel = recipe.data.category === 'Shakes' ? 'Blend' : 'Cook';
@@ -29,7 +31,7 @@ const cookLabel = recipe.data.category === 'Shakes' ? 'Blend' : 'Cook';
 					<div><span>Prep</span><strong>{recipe.data.prepTime} min</strong></div>
 					<div><span>{cookLabel}</span><strong>{recipe.data.cookTime} min</strong></div>
 					<div><span>Total</span><strong>{totalTime} min</strong></div>
-					<div><span>Serves</span><strong>{recipe.data.servings}</strong></div>
+					<div><span>Serves</span><strong data-scale>{recipe.data.servings}</strong></div>
 				</div>
 				{recipe.data.author && <p class="recipe-author">From {recipe.data.author}</p>}
 			</div>
@@ -38,29 +40,53 @@ const cookLabel = recipe.data.category === 'Shakes' ? 'Blend' : 'Cook';
 
 		<div class="recipe-actions">
 			<span><Clock size={17} aria-hidden="true" /> Ready in {totalTime} minutes</span>
-			<span><Users size={17} aria-hidden="true" /> {recipe.data.servings} servings</span>
+			<span><Users size={17} aria-hidden="true" /> <span data-scale>{recipe.data.servings}</span> servings</span>
 			<CookMode />
+			<label class="batch-size" hidden>Batch size
+				<select>
+					<option value="1">1×</option>
+					<option value="2">2×</option>
+					<option value="3">3×</option>
+				</select>
+			</label>
 			<button class="add-menu-button" type="button" data-menu-recipe={recipe.id} data-recipe-title={recipe.data.title} aria-pressed="false">Add to menu</button>
 			<a class="text-button" href={`${base}/#weekly-menu`}>View weekly menu</a>
 			<button class="print-button" type="button" onclick="window.print()"><Printer size={17} aria-hidden="true" /> Print recipe</button>
 		</div>
 		<p class="helper-text recipe-menu-status" data-menu-status role="status"></p>
 
+		<p class="helper-text batch-note" hidden>Amounts are scaled for cooking. Use separate pans as needed. Times, pan sizes, recipe notes, and the weekly menu use the original batch.</p>
 		<div class="recipe-content">
 			<aside class="ingredients">
 				<h2>Ingredients</h2>
 				{recipe.data.ingredientGroups.length ? recipe.data.ingredientGroups.map((group) => (
 					<section class="ingredient-group">
 						<h3>{group.heading}</h3>
-						<ul>{group.items.map((ingredient) => <li>{ingredient}</li>)}</ul>
+						<ul>{group.items.map((ingredient) => <li data-scale>{ingredient}</li>)}</ul>
 					</section>
 				)) : <ul>
-					{recipe.data.ingredients.map((ingredient) => <li>{ingredient}</li>)}
+					{recipe.data.ingredients.map((ingredient) => <li data-scale>{ingredient}</li>)}
 				</ul>}
 			</aside>
 			<section class="method prose">
-				<Content />
+				<Fragment set:html={method} />
 			</section>
 		</div>
 	</article>
 </BaseLayout>
+
+<script>
+	import { scaleText } from '../../lib/method';
+
+	const picker = document.querySelector<HTMLSelectElement>('.batch-size select')!;
+	const amounts = Array.from(document.querySelectorAll<HTMLElement>('[data-scale]'),
+		element => ({ element, original: element.textContent! }));
+	function updateBatch() {
+		const factor = Number(picker.value);
+		for (const { element, original } of amounts) element.textContent = scaleText(original, factor);
+		document.querySelector<HTMLElement>('.batch-note')!.hidden = factor === 1;
+	}
+	picker.parentElement!.hidden = false;
+	picker.addEventListener('change', updateBatch);
+	updateBatch();
+</script>

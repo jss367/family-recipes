@@ -25,7 +25,7 @@ ingredients:
 ## Method
 
 1. Preheat the oven to 350°F.
-2. Stir together the **creamed corn**, drained **whole kernel corn**, **corn muffin mix**, **sour cream**, and melted **butter** in a large bowl.
+2. Stir together the **creamed corn**, drained **whole kernel corn**{whole kernel}, **corn muffin mix**, **sour cream**, and melted **butter** in a large bowl.
 3. Pour the mixture into a parchment-lined 9x13-inch baking dish.
 4. Bake uncovered for 55 to 60 minutes, until golden.
 5. Let rest for 5 minutes before serving.

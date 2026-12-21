@@ -261,3 +261,8 @@ button:disabled { opacity: 0.5; cursor: default; }
 	.menu-drawer[open] { position: static; width: auto; height: auto; max-height: none; border: 0; box-shadow: none; }
 	.grocery-list > li { break-inside: avoid; }
 }
+
+.method-amount { color: var(--muted); font-size: 0.94em; }
+.batch-size { color: var(--muted); font-size: 0.8rem; }
+.batch-size select { margin-left: 4px; padding: 6px; font: inherit; color: var(--green); background: var(--white); border: 1px solid var(--line); border-radius: 4px; }
+.batch-note { margin-bottom: 24px; }

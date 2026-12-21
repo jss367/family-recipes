@@ -30,7 +30,7 @@ ingredients:
 
 ## Method
 
-1. Add the **water**, **lime juice**, **cucumber**, **apple**, **spinach**, **yogurt**, **mint**, and **ginger** to a blender.
+1. Add the **water**, **lime juice**{lime}, **cucumber**, **apple**, **spinach**, **yogurt**, **mint**, and **ginger** to a blender.
 2. Blend until smooth. Add the **ice** and blend again until cold and creamy.
 3. Add cold water a tablespoon at a time to reach your preferred consistency, then serve.
 

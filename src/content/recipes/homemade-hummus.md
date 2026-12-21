@@ -42,12 +42,12 @@ ingredients:
 
 ## Method
 
-1. **Soak** the **chickpeas** in cold water with 1/2 teaspoon of the **baking soda** for 8 hours or overnight. Drain and rinse.
-2. Put the soaked chickpeas in a medium saucepan with the remaining 1/2 teaspoon **baking soda** and 6 cups (1.4 L) **water**. Bring to a boil over medium-high heat, cover, and keep at a rapid simmer for 30 minutes.
-3. Uncover, add 1 teaspoon **kosher salt**, and cook 10 to 15 minutes more, until the chickpeas are very soft and mash easily. Drain well.
+1. **Soak** the **chickpeas**{dried chickpeas} in cold water with **baking soda**{=1/2 tsp} for 8 hours or overnight. Drain and rinse.
+2. Put the soaked chickpeas in a medium saucepan with the remaining **baking soda**{=1/2 tsp} and **water**{=6 cups}. Bring to a boil over medium-high heat, cover, and keep at a rapid simmer for 30 minutes.
+3. Uncover, add **kosher salt**{=1 tsp}, and cook 10 to 15 minutes more, until the chickpeas are very soft and mash easily. Drain well.
 4. Blend the hot chickpeas in a food processor for 1 to 2 minutes until smooth, scraping down the sides as needed.
-5. Add the **tahini**, **lemon juice**, **garlic**, **cumin**, 1 heaping teaspoon **kosher salt**, and **black pepper**. With the processor running, stream in the **ice water** 1 tablespoon at a time. Check the texture after 6 tablespoons and add more if you want it looser. Taste and adjust the salt, garlic, cumin, and lemon juice.
-6. For the topping, set a fine-mesh sieve over a bowl. Warm the **olive oil** in a frying pan over medium heat, add the sliced **garlic**, and cook, stirring often, for 2 to 2 1/2 minutes until just golden. Don't let it brown or it turns bitter. Add the **lemon peel** and cook 30 seconds more.
+5. Add the **tahini**, **lemon juice**, **garlic**{garlic:1}, **cumin**, **kosher salt**{=1 heaping tsp}, and **black pepper**. With the processor running, stream in the **ice water** 1 tablespoon at a time. Check the texture at the low end of the range and add more if you want it looser. Taste and adjust the salt, garlic, cumin, and lemon juice.
+6. For the topping, set a fine-mesh sieve over a bowl. Warm the **olive oil** in a frying pan over medium heat, add the sliced **garlic**{garlic:2}, and cook, stirring often, for 2 to 2 1/2 minutes until just golden. Don't let it brown or it turns bitter. Add the **lemon peel** and cook 30 seconds more.
 7. Strain the oil into the bowl. Move the garlic and peel to a plate and sprinkle with **flaky salt**.
 8. Spread the hummus in a shallow, lipped bowl and swirl the surface with the back of a spoon. Spoon the garlic-infused oil over the top, then add the fried garlic and lemon peel, **parsley**, and a sprinkle of **paprika** or **Aleppo pepper**. Serve with warm **pita**.
 

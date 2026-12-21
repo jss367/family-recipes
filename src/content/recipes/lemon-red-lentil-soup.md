@@ -36,6 +36,6 @@ ingredients:
 2. Add the **garlic**, **turmeric**, and **cumin**. Stir until fragrant, about 1 minute.
 3. Stir in the **water** and **vegetable base** until the base dissolves. Add the **lentils** and **bay leaves**. Bring to a boil, then reduce to a gentle simmer and cook until the lentils and vegetables are tender, 20 to 25 minutes.
 4. Remove the bay leaves. Blend part of the soup with an immersion blender, leaving some texture, or leave it chunky.
-5. Stir in the **lemon juice** and optional zest. Season with **salt** and **black pepper** before serving.
+5. Stir in the **lemon juice**{lemon} and optional zest. Season with **salt** and **black pepper** before serving.
 
 > The soup thickens as it cools. Add a splash of water when reheating leftovers.

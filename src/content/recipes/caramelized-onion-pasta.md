@@ -38,7 +38,7 @@ ingredients:
 
 ## Method
 
-1. Bring a large pot of salted water to a boil and cook the **pasta** according to the package directions. Reserve at least 1 cup of the pasta water before draining.
+1. Bring a large pot of salted water to a boil and cook the **pasta**{spaghetti} according to the package directions. Reserve **pasta water**{=at least 1 cup} before draining.
 2. Heat the **olive oil** in a large skillet over medium-high heat. Add the **onions** with a pinch of **salt** and **pepper** and cook for 5 minutes, until a golden fond forms on the bottom of the pan.
 3. Continue cooking the onions for about 15 minutes, deglazing with a splash of water every couple of minutes and stirring frequently, until deeply golden and caramelized.
 4. Reduce the heat to medium, add the **garlic**, and cook for 5 to 10 minutes, deglazing as needed, until soft and caramelized.

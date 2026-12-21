@@ -27,6 +27,17 @@ ingredients:
 
 List each component's share of a divided ingredient under that component. Simple recipes can keep a plain list of ingredient strings. Search, pantry matching, and grocery lists include ingredients from every group automatically.
 
+### Amounts in the directions
+
+Bold the ingredient when you use it, as in `Whisk the **cornstarch** into the **water**.` The recipe page adds the amount from the ingredient list when the bold words match a single line. Use a short reference immediately after the bold text for special cases.
+
+- `**vegetables**{vegetable mix}` looks up a different phrase in the ingredient list.
+- `**oil**{oil:2}` uses the second matching line, counting from the top across all groups.
+- `**water**{=5 tbsp}` gives the portion used in this step. Check that all portions add up to the listed total.
+- `**salt**{-}` leaves out the amount, for example when adding a pinch before measuring the rest.
+
+Check each batch size after editing a recipe. Keep oven temperatures, pan sizes, cooking times, and per-serving instructions in plain text.
+
 ## Pantry and weekly menu
 
 Enter comma-separated pantry ingredients on the home page to rank recipes by the proportion of required ingredients on hand. Open a recipe’s missing-ingredients list to see what else you need. Water, ice, and explicitly optional ingredients are excluded from the ranking. Matching checks ingredient names, not available quantities, and recognizes common varieties and aliases.

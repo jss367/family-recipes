@@ -53,13 +53,13 @@ ingredients:
 ## Method
 
 1. Preheat the oven to 415°F and line a baking sheet with parchment paper.
-2. Whisk together the **flour**, **cornstarch**, **garlic powder**, **salt**, and **baking powder**. Stir in the **oil** and **soy sauce**, then add the **water** a little at a time until the batter is thick and smooth.
-3. Toss the **cauliflower** florets in the batter to coat, then sprinkle with the **panko** and toss lightly again. Spread the florets in a single layer on the baking sheet.
+2. Whisk together the **flour**, **cornstarch**{cornstarch:1}, **garlic powder**, **salt**, and **baking powder**. Stir in the **oil**{oil:1} and **soy sauce**{soy sauce:1}, then add the **water**{water:1} a little at a time until the batter is thick and smooth.
+3. Toss the **cauliflower florets**{cauliflower} in the batter to coat, then sprinkle with the **panko** and toss lightly again. Spread the florets in a single layer on the baking sheet.
 4. Bake for 25 to 28 minutes, checking at 25 minutes, until crisp and golden. Remove and set aside.
-5. Meanwhile, heat the **oil** for the sauce in a large skillet over medium heat. Add the **garlic**, **ginger**, and **chili**, and cook for 2 to 3 minutes, until the garlic turns golden.
+5. Meanwhile, heat the **oil**{oil:2} for the sauce in a large skillet over medium heat. Add the **garlic**{cloves garlic}, **ginger**, and **chili**{red chili}, and cook for 2 to 3 minutes, until the garlic turns golden.
 6. Add the **onion**, **bell pepper**, and **celery**, and cook for about 8 minutes, until golden brown.
-7. Stir in the **chili sauce**, **soy sauce**, **ketchup**, **vinegar**, **black pepper**, and **sugar**, and bring to a boil.
-8. Whisk the **cornstarch** and **water** together to make a slurry, then stir it into the skillet. Cook until the sauce thickens, then taste and adjust soy sauce for salt or chili for heat.
+7. Stir in the **chili sauce**, **soy sauce**{soy sauce:2}, **ketchup**, **vinegar**, **black pepper**, and **sugar**, and bring to a boil.
+8. Whisk the **cornstarch**{cornstarch:2} and **water**{water:2} together to make a slurry, then stir it into the skillet. Cook until the sauce thickens, then taste and adjust soy sauce for salt or chili for heat.
 9. Let the sauce cool for about 5 minutes, then add the baked cauliflower and toss to coat.
 10. Top with **green onions** and serve right away.
 

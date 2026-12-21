@@ -48,14 +48,14 @@ ingredients:
 
 ## Method
 
-1. Rinse the **rice** in a fine-mesh sieve until the water runs nearly clear; drain. Drain and rinse the **chickpeas**, keeping the two cans separate.
-2. Heat the **olive oil** in a large saucepan over medium-high heat. Add the **carrots** and **onion** with a pinch of **salt** and cook until softened and lightly browned, about 10 minutes.
-3. Add the **garlic** and cook for 2 minutes, stirring often. Stir in the **tomato paste**, **oregano**, **coriander**, **turmeric**, and **red pepper flakes** and cook for 1 to 2 minutes, until darkened, deglazing with a splash of the measured **water** if needed.
-4. Add the rinsed rice and toss to coat. Stir in one can of chickpeas, salt, and **pepper**, then stir in the rest of the **water**, **vegetable base**, and half of the **dill** until the base dissolves. Bring to a boil.
+1. Rinse the **rice** in a fine-mesh sieve until the water runs nearly clear; drain. Drain and rinse the chickpeas for the soup and puree separately.
+2. Heat the **olive oil** in a large saucepan over medium-high heat. Add the **carrots** and **onion** with a pinch of **salt**{-} and cook until softened and lightly browned, about 10 minutes.
+3. Add the **garlic** and cook for 2 minutes, stirring often. Stir in the **tomato paste**, **oregano**, **coriander**, **turmeric**, and **red pepper flakes** and cook for 1 to 2 minutes, until darkened, deglazing with a splash of the measured water if needed.
+4. Add the rinsed rice and toss to coat. Stir in the **chickpeas**{chickpeas:1}, salt, and **pepper**, then stir in the **water** (less any used for deglazing), **vegetable base**, and the first half of the **dill**{=6 tbsp} until the base dissolves. Bring to a boil.
 5. Reduce the heat to low, cover, and simmer for 15 minutes, stirring once or twice.
-6. Meanwhile, roughly chop the **spinach**. Blend the remaining can of chickpeas with the **plant-based milk**, **lemon zest**, 2 tablespoons of the lemon juice, **nutritional yeast**, **miso**, 1 teaspoon salt, and pepper until smooth and creamy.
+6. Meanwhile, roughly chop the **spinach**. Blend the remaining **chickpeas**{chickpeas:2} with the **plant-based milk**, lemon zest and **lemon juice**{=2 tbsp}, **nutritional yeast**, **miso**, **salt**{kosher salt:2}, and pepper until smooth and creamy.
 7. Stir the chickpea puree and spinach into the soup and simmer for 1 to 2 minutes, until thickened and the greens have wilted.
-8. Remove from the heat and stir in the remaining dill and 1 tablespoon lemon juice. Taste and adjust the seasoning, then serve with a drizzle of olive oil.
+8. Remove from the heat and stir in the remaining **dill**{=6 tbsp} and **lemon juice**. Taste and adjust the seasoning, then serve with a drizzle of olive oil.
 
 > Swap in white beans for extra creaminess, or use basil or parsley in place of the dill. Leftovers keep in the fridge 5 to 6 days, or freeze in individual portions for 3 to 4 months; brighten with a little extra lemon zest, juice, and olive oil when reheating.
 >

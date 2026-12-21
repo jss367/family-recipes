@@ -28,7 +28,7 @@ ingredients:
 
 ## Method
 
-1. Pat the **salmon** dry. Lightly coat the flesh with a little of the **olive oil**, then sprinkle evenly with the **garlic powder**, **onion powder**, **paprika**, **salt**, and **black pepper**.
+1. Pat the **salmon** dry. Measure out the **olive oil** and use a little to coat the flesh, then sprinkle evenly with the **garlic powder**, **onion powder**, **paprika**, **salt**, and **black pepper**.
 2. Heat the remaining olive oil in a skillet over medium heat. Add the salmon skin-side down and cook for 5 to 7 minutes.
 3. Flip and cook for another 2 to 4 minutes, depending on thickness, until the thickest part reaches **145°F**. Keep the heat moderate so the spices do not scorch; lower it if they brown too quickly. Add the **butter** during the last minute and spoon it over the fish.
 4. Take the pan off the heat, squeeze the **lemon** over the salmon, and serve.

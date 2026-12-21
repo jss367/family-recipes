@@ -47,13 +47,13 @@ ingredients:
 ## Method
 
 1. Preheat the oven to 450°F.
-2. Sauté the **onion** in a pan over medium heat until translucent. Add the **garlic**, **tomato puree**, and spices, and cook for 2 minutes, until fragrant.
+2. Sauté the **onion** in a pan over medium heat until translucent. Add the **garlic**{garlic:1}, **tomato puree**, **chili powder**, **cumin**, **paprika**, **nutritional yeast**, and **salt**{salt:1}, and cook for 2 minutes, until fragrant.
 3. Dissolve the **vegetable base** in the hot **water**. Stir the broth and drained **beans** into the pan.
-4. Mash the beans with a potato masher into a thick paste, then finish with the **lime juice**.
-5. Coat a sheet pan with **oil or cooking spray**. Lay out the **tortillas**, spoon about 2 tablespoons of the bean mixture onto each, and top with **vegan cheese** if using.
+4. Mash the beans with a potato masher into a thick paste, then finish with the **lime juice**{lime:1}.
+5. Coat a sheet pan with **olive oil** or cooking spray. Lay out the **tortillas**, spoon about 2 tablespoons of the bean mixture onto each, and top with **vegan cheese** if using.
 6. Fold the tortillas in half, pressing to seal.
 7. Bake for 5 minutes, then flip and continue baking until crispy.
-8. While the tacos bake, blend the dressing ingredients until smooth.
+8. While the tacos bake, blend the **cilantro**, **garlic**{garlic:2}, **salt**{salt:2}, **vegan yogurt**, and **lime juice**{lime:2} until smooth.
 9. Serve the tacos with the dressing for dipping.
 
 > Swap in flour or oat tortillas if you prefer, and adjust the spices to taste. Flip the tacos halfway through baking for even crispiness on both sides, and serve them right away while they're still crisp. The bean mixture and dressing can both be made ahead — just assemble and bake right before serving.
