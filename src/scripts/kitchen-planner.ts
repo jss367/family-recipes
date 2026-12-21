@@ -1,4 +1,4 @@
-import { coverage, groceryList, inPantry, parsePantry, type GroceryItem, type PlannerRecipe } from '../lib/ingredients';
+import { coverage, formatAmount, groceryList, inPantry, parsePantry, type GroceryItem, type PlannerRecipe } from '../lib/ingredients';
 import { saveState, state } from '../lib/planner-state';
 
 const recipes: PlannerRecipe[] = JSON.parse(document.querySelector('#planner-data')!.textContent!);
@@ -63,10 +63,10 @@ function renderCatalog() {
 
 function renderMenu() {
 	const selected = state.menu.map((id) => byId.get(id)).filter((recipe): recipe is PlannerRecipe => !!recipe);
-	const signature = JSON.stringify(selected.map((recipe) => recipe.id));
+	const signature = JSON.stringify(selected.map(({ id }) => [id, state.batches[id]]));
 	if (signature !== menuSignature) {
 		menuSignature = signature;
-		groceries = groceryList(selected);
+		groceries = groceryList(selected, state.batches);
 		state.checked = state.checked.filter((key) => groceries.some((item) => item.checkKey === key));
 		const menu = get('menu-list');
 		menu.replaceChildren();
@@ -75,7 +75,9 @@ function renderMenu() {
 			const info = element('div');
 			const link = element('a', recipe.title);
 			link.href = recipe.url;
-			info.append(link, element('p', `Serves ${recipe.servings}`, 'helper-text'));
+			const factor = state.batches[recipe.id] ?? 1;
+			const batch = factor === 1 ? '' : ` · ${factor === 0.5 ? '½' : factor}× batch`;
+			info.append(link, element('p', `Serves ${formatAmount(recipe.servings * factor)}${batch}`, 'helper-text'));
 			const remove = element('button', 'Remove', 'text-button');
 			remove.type = 'button';
 			remove.setAttribute('aria-label', `Remove ${recipe.title} from menu`);

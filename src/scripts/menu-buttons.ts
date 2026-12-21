@@ -21,6 +21,8 @@ document.querySelectorAll<HTMLButtonElement>('[data-menu-recipe]').forEach((butt
 		const id = button.dataset.menuRecipe!;
 		const selected = state.menu.includes(id);
 		state.menu = selected ? state.menu.filter((entry) => entry !== id) : [...state.menu, id];
+		const picker = document.querySelector<HTMLSelectElement>('.batch-size select');
+		if (!selected && picker) state.batches[id] = Number(picker.value);
 		saveState();
 		const status = document.querySelector('[data-menu-status]') ?? document.querySelector('#planner-status');
 		if (status) status.textContent = `${button.dataset.recipeTitle} ${selected ? 'removed from' : 'added to'} your menu.`;

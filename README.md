@@ -38,11 +38,15 @@ Bold the ingredient when you use it, as in `Whisk the **cornstarch** into the **
 
 Check each batch size after editing a recipe. Keep oven temperatures, pan sizes, cooking times, and per-serving instructions in plain text.
 
+## Batch size
+
+Choose **½×**, **1×**, **2×**, or **3×** on a recipe page to change servings, ingredients, and measured amounts in the directions. Printing uses the selected quantities. Times, temperatures, pan sizes, and recipe notes stay as written.
+
 ## Pantry and weekly menu
 
 Enter comma-separated pantry ingredients on the home page to rank recipes by the proportion of required ingredients on hand. Open a recipe’s missing-ingredients list to see what else you need. Water, ice, and explicitly optional ingredients are excluded from the ranking. Matching checks ingredient names, not available quantities, and recognizes common varieties and aliases.
 
-Use **Add to menu** on recipe cards or recipe pages, then open **This week’s menu & grocery list**. The checklist combines ingredients for one batch of each selected recipe at its listed serving size. Compatible quantities are totaled; ranges, alternatives, and other complex amounts retain their original wording and recipe details. Check items individually or use **Check off pantry matches**, then copy the remaining shopping list.
+Use **Add to menu** on recipe cards or recipe pages, then open **This week’s menu & grocery list**. Recipes added from a card start at 1×. Recipes added from a recipe page use the selected batch size. Changing the batch size of a recipe already on the menu updates the grocery list. The checklist totals compatible quantities and shows ranges, alternatives, and package sizes separately. Check items individually or use **Check off pantry matches**, then copy the remaining shopping list.
 
 The pantry, menu, and checklist are saved in local browser storage and do not sync across devices. Clearing the menu starts a new plan without clearing the pantry. Changing the recipes contributing to a grocery item resets that item’s checkmark so its new quantity can be reviewed.
 

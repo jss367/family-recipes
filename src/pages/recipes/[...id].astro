@@ -40,11 +40,12 @@ const cookLabel = recipe.data.category === 'Shakes' ? 'Blend' : 'Cook';
 
 		<div class="recipe-actions">
 			<span><Clock size={17} aria-hidden="true" /> Ready in {totalTime} minutes</span>
-			<span><Users size={17} aria-hidden="true" /> <span data-scale>{recipe.data.servings}</span> servings</span>
+			<span><Users size={17} aria-hidden="true" /> <span data-scale aria-live="polite">{recipe.data.servings} {recipe.data.servings === 1 ? 'serving' : 'servings'}</span></span>
 			<CookMode />
 			<label class="batch-size" hidden>Batch size
 				<select>
-					<option value="1">1×</option>
+					<option value="0.5">½×</option>
+					<option value="1" selected>1×</option>
 					<option value="2">2×</option>
 					<option value="3">3×</option>
 				</select>
@@ -55,7 +56,10 @@ const cookLabel = recipe.data.category === 'Shakes' ? 'Blend' : 'Cook';
 		</div>
 		<p class="helper-text recipe-menu-status" data-menu-status role="status"></p>
 
-		<p class="helper-text batch-note" hidden>Amounts are scaled for cooking. Use separate pans as needed. Times, pan sizes, recipe notes, and the weekly menu use the original batch.</p>
+		<p class="helper-text batch-note" hidden>
+			Times, pan sizes, and recipe notes are for the original batch. Adjust pans as needed and check for doneness.
+			<span hidden data-egg-tip>For half an egg, beat one egg and use half.</span>
+		</p>
 		<div class="recipe-content">
 			<aside class="ingredients">
 				<h2>Ingredients</h2>
@@ -77,6 +81,9 @@ const cookLabel = recipe.data.category === 'Shakes' ? 'Blend' : 'Cook';
 
 <script>
 	import { scaleText } from '../../lib/method';
+	import { saveState, state } from '../../lib/planner-state';
+
+	const id = document.querySelector<HTMLElement>('[data-menu-recipe]')!.dataset.menuRecipe!;
 
 	const picker = document.querySelector<HTMLSelectElement>('.batch-size select')!;
 	const amounts = Array.from(document.querySelectorAll<HTMLElement>('[data-scale]'),
@@ -85,8 +92,22 @@ const cookLabel = recipe.data.category === 'Shakes' ? 'Blend' : 'Cook';
 		const factor = Number(picker.value);
 		for (const { element, original } of amounts) element.textContent = scaleText(original, factor);
 		document.querySelector<HTMLElement>('.batch-note')!.hidden = factor === 1;
+		document.querySelector<HTMLElement>('[data-egg-tip]')!.hidden = factor !== 0.5 ||
+			!amounts.some(({ element }) => /\b1\/2 (?:large )?eggs?\b/.test(element.textContent!));
 	}
+	function restoreBatch() {
+		if (state.menu.includes(id)) picker.value = String(state.batches[id] ?? 1);
+		updateBatch();
+	}
+	picker.addEventListener('change', () => {
+		if (state.menu.includes(id)) {
+			state.batches[id] = Number(picker.value);
+			saveState();
+		} else {
+			updateBatch();
+		}
+	});
+	window.addEventListener('planner-change', restoreBatch);
+	restoreBatch();
 	picker.parentElement!.hidden = false;
-	picker.addEventListener('change', updateBatch);
-	updateBatch();
 </script>

@@ -1,3 +1,5 @@
+import { scaleText } from './method.ts';
+
 export interface Ingredient {
 	text: string;
 	name: string;
@@ -164,24 +166,33 @@ export interface GroceryItem {
 }
 
 export function formatAmount(amount: number): string {
-	const rounded = Math.round(amount * 100) / 100;
-	const whole = Math.floor(rounded);
-	const fraction = rounded - whole;
-	for (const [decimal, label] of [[0.125, '⅛'], [0.25, '¼'], [1 / 3, '⅓'], [0.5, '½'], [2 / 3, '⅔'], [0.75, '¾']] as const) {
-		if (Math.abs(fraction - decimal) < 0.006) return `${whole || ''}${label}`;
+	const whole = Math.floor(amount);
+	const fraction = amount - whole;
+	for (const [decimal, label] of [
+		[1 / 8, '⅛'], [1 / 6, '⅙'], [1 / 4, '¼'], [1 / 3, '⅓'], [3 / 8, '⅜'], [1 / 2, '½'],
+		[5 / 8, '⅝'], [2 / 3, '⅔'], [3 / 4, '¾'], [5 / 6, '⅚'], [7 / 8, '⅞'],
+	] as const) {
+		if (Math.abs(fraction - decimal) < 1e-8) return `${whole || ''}${label}`;
 	}
-	return String(rounded);
+	// Halving an eighth leaves a sixteenth, which has no single-character fraction.
+	if (Number.isInteger(fraction * 16) && fraction) return `${whole ? whole + ' ' : ''}${fraction * 16}/16`;
+	return String(Math.round(amount * 100) / 100);
 }
 
 function formatQuantity(amount: number, unit: string): string {
-	if (unit === 'tsp' && amount >= 12) return `${formatAmount(amount / 48)} cups`;
+	if (unit === 'tsp' && amount >= 12) return `${formatAmount(amount / 48)} ${amount <= 48 ? 'cup' : 'cups'}`;
 	if (unit === 'tsp' && amount >= 3) return `${formatAmount(amount / 3)} tbsp`;
+	if (amount <= 1) unit = unit === 'bunches' ? 'bunch' : unit.replace(/s$/, '');
 	return `${formatAmount(amount)} ${unit}`.trim();
 }
 
-export function groceryList(recipes: PlannerRecipe[]): GroceryItem[] {
+export function groceryList(recipes: PlannerRecipe[], batches: Record<string, number> = {}): GroceryItem[] {
 	const groups = new Map<string, { ingredient: Ingredient; entries: { id: string; recipe: string; ingredient: Ingredient }[] }>();
 	for (const recipe of recipes) for (const ingredient of recipeIngredients(recipe.ingredients)) {
+		// Parse the original wording so varying the batch never changes the pantry key.
+		const factor = batches[recipe.id] ?? 1;
+		ingredient.text = scaleText(ingredient.text, factor);
+		if (ingredient.quantity) ingredient.quantity.amount *= factor;
 		const group = groups.get(ingredient.key) ?? { ingredient, entries: [] };
 		group.entries.push({ id: recipe.id, recipe: recipe.title, ingredient });
 		groups.set(ingredient.key, group);

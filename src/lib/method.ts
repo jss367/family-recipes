@@ -4,6 +4,8 @@ const measure = new RegExp(
 	String.raw`^(?:(?:scant|about|generous|up to) )?${number}(?: to ${number})?(?:-inch piece| (?:\([^)]+\) )?(?:cans?|blocks?)| (?:small |large |medium )?(?:garlic )?(?:heads?|pieces?|cloves?|stalks?|fillets?|sticks?|blocks?|slices?|sheets?|sprigs?|scoops?|handfuls?|pinches|pinch|strips?|bunches|bunch)| (?:packed |heaping )?(?:cups?|teaspoons?|tablespoons?|tsp|tbsp|ounces?|grams?|oz|lb)|g| (?:small|large|medium))?\b`, 'i'
 );
 const plural: Record<string, string> = {
+	box: 'boxes', tube: 'tubes', package: 'packages', chili: 'chilies', chile: 'chiles',
+	jalapeño: 'jalapeños', crust: 'crusts', pound: 'pounds', serving: 'servings',
 	egg: 'eggs', onion: 'onions', pepper: 'peppers', potato: 'potatoes', cucumber: 'cucumbers',
 	apple: 'apples', shallot: 'shallots', avocado: 'avocados', pod: 'pods', banana: 'bananas', carrot: 'carrots',
 	cup: 'cups', teaspoon: 'teaspoons', tablespoon: 'tablespoons', ounce: 'ounces', gram: 'grams',
@@ -12,11 +14,15 @@ const plural: Record<string, string> = {
 	handful: 'handfuls', pinch: 'pinches', bunch: 'bunches', leaf: 'leaves', lime: 'limes', lemon: 'lemons',
 };
 
+const singular = Object.fromEntries(Object.entries(plural).map(([one, many]) => [many, one]));
+
 function multiply(raw: string, factor: number) {
+	if (raw.includes('.')) return String(Number((Number(raw) * factor).toFixed(4)));
 	const parts = raw.split(' ');
-	const [n, d = 1] = parts.pop()!.split('/').map(Number);
-	const total = (Number(parts[0] ?? 0) * d + n) * factor;
-	if (d === 1) return String(Number(total.toFixed(4)));
+	const [n, denominator = 1] = parts.pop()!.split('/').map(Number);
+	// Halve by doubling the denominator so all reduction uses integers.
+	const d = factor === 0.5 ? denominator * 2 : denominator;
+	const total = (Number(parts[0] ?? 0) * denominator + n) * (factor === 0.5 ? 1 : factor);
 	const gcd = (a: number, b: number): number => b ? gcd(b, a % b) : a;
 	const divisor = gcd(total, d);
 	const whole = Math.floor(total / d);
@@ -26,7 +32,7 @@ function multiply(raw: string, factor: number) {
 // A recipe line can include both scalable amounts and fixed details (package weights,
 // slice thickness, soaking time). Only scale numbers in quantity positions.
 const quantity = new RegExp(String.raw`\b(${number})(?: to (${number}))?`, 'gi');
-const modifiers = /^( (?:\([^)]+\) |(?:packed|large|small|medium|garlic|heaping|cinnamon|yellow|red|green|ripe|extra-large|frozen|Japanese|black cardamom|bell|serrano|sweet) )*)([a-z]+)\b/i;
+const modifiers = /^( (?:\([^)]+\) |(?:packed|large|small|medium|garlic|heaping|cinnamon|yellow|red|green|ripe|extra-large|frozen|Japanese|black cardamom|bell|serrano|sweet|skin-on salmon|celery|bay|chipotle|dried|chile|Fresno|prepared \d+-inch graham cracker) )*)([a-zñ]+)\b/i;
 
 function isQuantity(before: string, after: string) {
 	if (!before) return true;
@@ -51,15 +57,18 @@ export function scaleText(text: string, factor: number): string {
 		result += last ? multiply(first, factor) + ' to ' + upper : upper;
 		cursor = end;
 		const unit = rest.match(modifiers);
-		if (unit && plural[unit[2]] && !/^(?:1|\d+\/\d+)$/.test(upper)) {
-			result += unit[1] + plural[unit[2]];
+		const forms = /^(?:1|\d+\/\d+)$/.test(upper) ? singular : plural;
+		if (unit && forms[unit[2]]) {
+			result += unit[1] + forms[unit[2]];
 			cursor += unit[0].length;
 		}
 	}
 	return (result + text.slice(cursor))
 		.replace(/^(\d+ cans, [\d.]+ oz)$/, '$1 each')
-		.replace(/\bone (can|box|tube|package)\b/g, (_, unit) => `${factor} ${unit === 'box' ? 'boxes' : unit + 's'}`)
-		.replace(/about one (\d+ oz) can/, `about ${factor} $1 cans`);
+		.replace(/^1 (can|block), ([\d.]+ oz) each$/, '1 $1, $2')
+		.replace(/^1\/2 can, ([\d.]+) oz$/, (_, size) => `1/2 of ${size === '8' ? 'an' : 'a'} ${size}-oz can`)
+		.replace(/\bone (\d+ oz )?(can|box|tube|package)\b/g, (_, size = '', unit) =>
+			factor === 0.5 ? `1/2 ${size ? 'of a ' + size : ''}${unit}` : `${factor} ${size}${plural[unit]}`);
 }
 
 export function ingredientAmount(line: string): string {
