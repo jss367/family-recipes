@@ -17,7 +17,8 @@ dateAdded: 2026-12-18
 ingredients:
   - heading: For the rice and chickpeas
     items:
-      - 2 cups plus 2 tablespoons low-sodium vegetable broth
+      - 2 cups plus 2 tablespoons water
+      - 2 1/8 teaspoons Better Than Bouillon Vegetable Base
       - 1 1/4 cups jasmine rice
       - 2 bay leaves
       - Kosher salt and freshly ground black pepper
@@ -38,9 +39,9 @@ ingredients:
 ## Method
 
 1. Arrange a rack in the middle of the oven and heat to 475 degrees.
-2. Add the **vegetable broth** to a microwave-safe bowl or large jar. Microwave at full power for 3 to 4 minutes, or until steaming (or heat it in a saucepan over high until steaming). Be careful not to overheat the liquid at this point, as you don't want much liquid to evaporate.
-3. While the broth heats up, place the **rice**, **bay leaves**, 1 1/2 teaspoons **salt** and a generous amount of **black pepper** in a 9-by-13-inch baking dish or similar casserole-style pan.
-4. Pour the hot broth on top of the rice mixture, then add the **ras el hanout** and stir to combine. Add the **chickpeas**, **olive oil**, **preserved lemon**, **sun-dried tomatoes** and **almonds** (if using). Stir well to combine. Nestle most of the **mint** sprigs into the dish, reserving a few for garnish. Cover the pan tightly with foil (or an oven-safe lid).
+2. Add the **water** to a microwave-safe bowl or large jar. Microwave at full power for 3 to 4 minutes, or until steaming (or heat it in a saucepan over high until steaming). Be careful not to overheat the liquid at this point, as you don't want much liquid to evaporate.
+3. While the water heats up, place the **rice**, **bay leaves**, **salt** to taste, and a generous amount of **black pepper** in a 9-by-13-inch baking dish or similar casserole-style pan.
+4. Stir the **vegetable base** into the hot water until dissolved. Pour the hot broth on top of the rice mixture, then add the **ras el hanout** and stir to combine. Add the **chickpeas**, **olive oil**, **preserved lemon**, **sun-dried tomatoes** and **almonds** (if using). Stir well to combine. Nestle most of the **mint** sprigs into the dish, reserving a few for garnish. Cover the pan tightly with foil (or an oven-safe lid).
 5. Bake until the liquid is absorbed and the rice is tender but not too soft or mushy, about 20 minutes.
 6. While the rice bakes, make the harissa yogurt: in a medium bowl, whisk together the **Greek yogurt** and **harissa**. If using, finely grate the **garlic** into the bowl and stir to combine. Taste, adding more harissa and salt to taste.
 7. When the rice is done, pluck out and discard the mint sprigs and bay leaves. If time permits, let the rice rest for 10 to 15 minutes to allow the flavors to meld.

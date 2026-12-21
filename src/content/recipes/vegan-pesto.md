@@ -33,6 +33,6 @@ ingredients:
 3. Taste and adjust: more nutritional yeast for a cheesier flavor, salt for depth, nuts for nuttiness, garlic for bite, or lemon for brightness.
 4. Use on pasta, in sauces and dressings, or spread on bread.
 
-> Keeps covered in the fridge for up to a week, or freeze in ice cube trays for longer storage. Swap the olive oil for broth or water for a lower-fat version, and use sunflower seeds in place of the nuts for a nut-free pesto.
+> Keeps covered in the fridge for up to a week, or freeze in ice cube trays for longer storage. For a lower-fat pesto, replace the olive oil with water or cooled broth made with Better Than Bouillon Vegetable Base (1 teaspoon per cup of hot water). For a nut-free pesto, use sunflower seeds in place of the nuts.
 >
 > Adapted from [Minimalist Baker](https://minimalistbaker.com/easy-vegan-pesto-5-minutes/).

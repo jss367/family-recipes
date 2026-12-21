@@ -27,7 +27,8 @@ ingredients:
       - 1 tablespoon nutritional yeast
       - 1 teaspoon salt
       - 2 (15 oz) cans black beans, drained and rinsed
-      - 1/4 cup vegetable broth
+      - 1/4 cup hot water
+      - 1/4 teaspoon Better Than Bouillon Vegetable Base
       - 1 lime, juiced
   - heading: For assembling the tacos
     items:
@@ -46,8 +47,8 @@ ingredients:
 ## Method
 
 1. Preheat the oven to 450°F.
-2. Sauté the **onion** in a pan over medium heat until translucent. Add the **garlic**, **tomato puree**, **broth**, and spices, and cook for 2 minutes, until fragrant.
-3. Stir in the drained **beans** and broth until combined.
+2. Sauté the **onion** in a pan over medium heat until translucent. Add the **garlic**, **tomato puree**, and spices, and cook for 2 minutes, until fragrant.
+3. Dissolve the **vegetable base** in the hot **water**. Stir the broth and drained **beans** into the pan.
 4. Mash the beans with a potato masher into a thick paste, then finish with the **lime juice**.
 5. Coat a sheet pan with **oil or cooking spray**. Lay out the **tortillas**, spoon about 2 tablespoons of the bean mixture onto each, and top with **vegan cheese** if using.
 6. Fold the tortillas in half, pressing to seal.

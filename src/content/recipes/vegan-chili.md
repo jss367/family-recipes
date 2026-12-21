@@ -28,7 +28,8 @@ ingredients:
       - 1 1/2 teaspoons smoked paprika
       - 1 tablespoon Mexican oregano
       - 3/4 cup dry red wine
-      - 2 cups vegetable broth
+      - 2 cups water
+      - 2 teaspoons Better Than Bouillon Vegetable Base
       - 2 (15 oz) cans pinto beans, drained and rinsed
       - 1 (15 oz) can navy beans, drained and rinsed
       - 2 tablespoons cocoa powder
@@ -54,7 +55,7 @@ ingredients:
 2. Add the **garlic**, **jalapeños**, and **tomato paste** and cook for 2 to 3 minutes, until the tomato paste darkens.
 3. Stir in the **chili powder**, **cumin**, **smoked paprika**, and **oregano** and cook, stirring vigorously, for 30 seconds.
 4. Deglaze the pot with the **red wine**, scraping up any browned bits from the bottom.
-5. Add the **broth**, **pinto beans**, **navy beans**, **chipotle peppers** and **adobo sauce**, **bay leaves**, salt, **pepper**, **cocoa powder**, **maple syrup**, and **tamari**.
+5. Pour in the **water** and stir in the **vegetable base** until it dissolves. Add the **pinto beans**, **navy beans**, **chipotle peppers** and **adobo sauce**, **bay leaves**, salt, **pepper**, **cocoa powder**, **maple syrup**, and **tamari**.
 6. Crush the **tomatoes** by hand and add them along with their juices. Bring to a boil, then reduce to a gentle simmer.
 7. Simmer uncovered for about 1 1/2 hours, stirring every 10 minutes, until thick and velvety. Remove the bay leaves.
 8. If using, stir in the **masa harina** and simmer 3 minutes more to thicken further.

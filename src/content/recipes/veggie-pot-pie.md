@@ -18,7 +18,8 @@ ingredients:
   - heading: For the vegetable filling
     items:
       - 3 cups frozen vegetable mix, peas, carrots, corn etc.
-      - 1 cup vegetable broth
+      - 1 cup cold water, divided
+      - 1 teaspoon Better Than Bouillon Vegetable Base
       - 15 oz coconut milk, one can
       - 2 (15-oz) cans white beans, drained and rinsed
       - 1 teaspoon salt
@@ -29,7 +30,7 @@ ingredients:
       - 1 teaspoon onion powder
       - 1 tablespoon dried thyme
       - 3 tablespoons nutritional yeast
-      - 5 tablespoons cornstarch, mixed with 5 tablespoons vegetable broth from above
+      - 5 tablespoons cornstarch
   - heading: For the pastry crust
     items:
       - 1 sheet puff pastry, flaky crust is usually dairy free
@@ -38,7 +39,7 @@ ingredients:
 ## Method
 
 1. Preheat the oven to 375°F.
-2. Whisk the **cornstarch** with 5 tablespoons of the **vegetable broth** to make a slurry. Add the **vegetables**, remaining broth, **coconut milk**, **beans**, **salt**, **pepper**, **turmeric**, **garlic powder**, **sage**, **onion powder**, **nutritional yeast**, and the cornstarch slurry to a 9x13 casserole dish. Stir until well combined; the mixture will look watery but thickens in the oven.
+2. Whisk the **cornstarch** with 5 tablespoons of the cold **water** to make a slurry. Heat the remaining water and stir in the **vegetable base** until dissolved. Add the **vegetables**, the broth, **coconut milk**, **beans**, **salt**, **pepper**, **turmeric**, **garlic powder**, **sage**, **onion powder**, **nutritional yeast**, and the cornstarch slurry to a 9x13 casserole dish. Stir until well combined; the mixture will look watery but thickens in the oven.
 3. Drape the **puff pastry** over the top of the dish, sealing the edges, and cut a few diagonal slits in the top.
 4. Bake for 45 to 55 minutes, until the pastry is golden and flaky. Enjoy immediately, or store in the fridge for up to four days.
 

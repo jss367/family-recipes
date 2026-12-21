@@ -21,7 +21,8 @@ ingredients:
   - 1 medium yellow onion, diced
   - 4 garlic cloves, minced
   - 1 1/2 cups dry red lentils, rinsed
-  - 6 cups low-sodium vegetable stock
+  - 6 cups water
+  - 2 tablespoons Better Than Bouillon Vegetable Base
   - 2 bay leaves
   - 1/2 teaspoon ground turmeric
   - 1 teaspoon ground cumin
@@ -33,8 +34,8 @@ ingredients:
 
 1. Warm the **olive oil** in a large pot over medium heat. Add the **carrots**, **celery**, and **onion** and cook until beginning to soften, 7 to 8 minutes.
 2. Add the **garlic**, **turmeric**, and **cumin**. Stir until fragrant, about 1 minute.
-3. Add the **lentils**, **stock**, and **bay leaves**. Bring to a boil, then reduce to a gentle simmer and cook until the lentils and vegetables are tender, 20 to 25 minutes.
+3. Stir in the **water** and **vegetable base** until the base dissolves. Add the **lentils** and **bay leaves**. Bring to a boil, then reduce to a gentle simmer and cook until the lentils and vegetables are tender, 20 to 25 minutes.
 4. Remove the bay leaves. Blend part of the soup with an immersion blender, leaving some texture, or leave it chunky.
 5. Stir in the **lemon juice** and optional zest. Season with **salt** and **black pepper** before serving.
 
-> The soup thickens as it cools. Add a splash of stock or water when reheating leftovers.
+> The soup thickens as it cools. Add a splash of water when reheating leftovers.

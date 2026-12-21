@@ -32,7 +32,8 @@ ingredients:
       - 1/4 to 1/2 teaspoon cayenne pepper (optional)
       - Pinch of ground cloves
       - Kosher salt and black pepper, to taste
-      - 2 cups vegetable broth
+      - 2 cups hot water
+      - 2 teaspoons Better Than Bouillon Vegetable Base
       - 3 cups frozen butternut squash cubes (no need to thaw)
       - 2 (15 oz) cans chickpeas, drained and rinsed
       - 2 bay leaves
@@ -56,7 +57,7 @@ ingredients:
 2. Heat the **olive oil** in a Dutch oven over medium-high heat. Add the **onion** with a pinch of **salt** and cook until golden, 7 to 8 minutes, adding a splash of water if it starts to catch.
 3. Add the **bell pepper**, **garlic**, and **cinnamon stick** and cook for 3 minutes, stirring frequently.
 4. Stir in the spice mix and cook, stirring constantly, for 1 minute, adding a little water if the pan looks dry.
-5. Pour in a splash of the **broth** to deglaze, scraping up any browned bits. Add the remaining broth, **frozen squash** (straight from the freezer), **chickpeas**, **bay leaves**, salt, **tomatoes**, and **dates** and bring to a boil.
+5. Dissolve the **vegetable base** in the hot **water**. Pour in a splash of the broth to deglaze, scraping up any browned bits. Add the remaining broth, **frozen squash** (straight from the freezer), **chickpeas**, **bay leaves**, salt, **tomatoes**, and **dates** and bring to a boil.
 6. Drizzle generously with olive oil, stir, and reduce the heat to medium-low so the pot simmers gently. Cover with the lid.
 7. Simmer covered for about 20 minutes, stirring occasionally, until the squash is tender and the mixture has thickened into a stew. If it's still loose, uncover and simmer a few minutes more.
 8. Meanwhile, stir together the **yogurt**, **lemon juice**, coriander, and a pinch of salt for the yogurt sauce.

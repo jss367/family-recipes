@@ -30,7 +30,8 @@ ingredients:
       - 1 teaspoon garam masala
       - Kosher salt and black pepper, to taste
       - 1 cup dry red lentils, rinsed
-      - 2 cups low-sodium vegetable broth
+      - 2 cups water
+      - 2 teaspoons Better Than Bouillon Vegetable Base
       - 14 oz crushed tomatoes, one can
       - 13.5 oz full-fat coconut milk, one can
       - 3 tablespoons creamy almond butter
@@ -46,7 +47,7 @@ ingredients:
 1. Rinse the **lentils** until the water runs clear.
 2. Warm the **coconut oil** in a large skillet over medium heat. Add the **garlic**, **ginger**, **turmeric**, and **serrano pepper** and cook for about 2 minutes, until fragrant.
 3. Stir in the **cumin**, **coriander**, **chili powder**, **curry powder**, and **garam masala**; cook 30 to 60 seconds more.
-4. Pour in the **vegetable broth**, scraping up any browned bits from the bottom of the skillet.
+4. Pour in the **water**, scraping up any browned bits from the bottom of the skillet. Stir in the **vegetable base** until dissolved.
 5. Add the lentils and **crushed tomatoes**. Reduce the heat, cover, and simmer for 20 to 25 minutes, until the lentils are soft.
 6. Stir in the **coconut milk**, **almond butter**, **salt**, and **pepper**. Cook uncovered for 5 to 8 minutes, until creamy.
 7. Finish with the **lemon juice** and **cilantro**, then serve over **basmati rice** with **flatbread**.

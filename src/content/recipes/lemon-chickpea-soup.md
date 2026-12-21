@@ -31,7 +31,8 @@ ingredients:
       - 1/2 teaspoon ground coriander
       - 1/2 teaspoon ground turmeric
       - 1/4 to 1/2 teaspoon red pepper flakes
-      - 4 cups vegetable broth
+      - 4 cups water
+      - 4 teaspoons Better Than Bouillon Vegetable Base
       - 3 oz baby spinach or kale
       - 1 tablespoon lemon juice, from 1 large lemon shared with the puree
   - heading: For the creamy chickpea puree
@@ -49,8 +50,8 @@ ingredients:
 
 1. Rinse the **rice** in a fine-mesh sieve until the water runs nearly clear; drain. Drain and rinse the **chickpeas**, keeping the two cans separate.
 2. Heat the **olive oil** in a large saucepan over medium-high heat. Add the **carrots** and **onion** with a pinch of **salt** and cook until softened and lightly browned, about 10 minutes.
-3. Add the **garlic** and cook for 2 minutes, stirring often. Stir in the **tomato paste**, **oregano**, **coriander**, **turmeric**, and **red pepper flakes** and cook for 1 to 2 minutes, until darkened, deglazing with a splash of **broth** if needed.
-4. Add the rinsed rice and toss to coat. Stir in one can of chickpeas, salt, and **pepper**, then pour in the vegetable broth and half of the **dill**. Bring to a boil.
+3. Add the **garlic** and cook for 2 minutes, stirring often. Stir in the **tomato paste**, **oregano**, **coriander**, **turmeric**, and **red pepper flakes** and cook for 1 to 2 minutes, until darkened, deglazing with a splash of the measured **water** if needed.
+4. Add the rinsed rice and toss to coat. Stir in one can of chickpeas, salt, and **pepper**, then stir in the rest of the **water**, **vegetable base**, and half of the **dill** until the base dissolves. Bring to a boil.
 5. Reduce the heat to low, cover, and simmer for 15 minutes, stirring once or twice.
 6. Meanwhile, roughly chop the **spinach**. Blend the remaining can of chickpeas with the **plant-based milk**, **lemon zest**, 2 tablespoons of the lemon juice, **nutritional yeast**, **miso**, 1 teaspoon salt, and pepper until smooth and creamy.
 7. Stir the chickpea puree and spinach into the soup and simmer for 1 to 2 minutes, until thickened and the greens have wilted.
