@@ -124,7 +124,7 @@ h1, h2 { font-family: 'Newsreader', Georgia, serif; }
 .detail-meta strong { font-size: 0.87rem; }
 .recipe-author { margin: 16px 0 0; color: var(--muted); font-size: 0.8rem; }
 
-.recipe-actions { margin-block: 34px 44px; min-height: 54px; display: flex; align-items: center; gap: 26px; padding: 9px 9px 9px 18px; border: 1px solid var(--line); background: var(--white); }
+.recipe-actions { flex-wrap: wrap; margin-block: 34px 44px; min-height: 54px; display: flex; align-items: center; gap: 26px; padding: 9px 9px 9px 18px; border: 1px solid var(--line); background: var(--white); }
 .recipe-actions > span { display: inline-flex; align-items: center; gap: 7px; color: var(--muted); font-size: 0.8rem; }
 .print-button { min-height: 36px; margin-left: auto; display: inline-flex; align-items: center; gap: 7px; padding: 7px 12px; border: 1px solid var(--green); border-radius: 4px; color: var(--white); background: var(--green); font-size: 0.78rem; font-weight: 700; }
 .print-button:hover { background: #334c39; }
@@ -251,7 +251,6 @@ button:disabled { opacity: 0.5; cursor: default; }
 @media (max-width: 800px) {
 	.catalog-heading { display: block; margin-bottom: 20px; }
 	.catalog-heading h1 { margin-bottom: 8px; }
-	.recipe-actions { flex-wrap: wrap; }
 }
 @media (max-width: 540px) {
 	.catalog-band { padding-top: 24px; }

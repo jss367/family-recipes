@@ -1,0 +1,96 @@
+<div hidden data-cook-mode>
+	<label>
+		<input type="checkbox" role="switch" aria-describedby="cook-status" autocomplete="off" />
+		Cook mode
+	</label>
+	<small id="cook-status" role="status">Keep screen awake</small>
+</div>
+
+<style>
+	label {
+		display: flex;
+		align-items: center;
+		gap: 8px;
+		color: var(--green);
+		font-size: 0.85rem;
+		font-weight: 600;
+		cursor: pointer;
+	}
+
+	input {
+		appearance: none;
+		width: 34px;
+		height: 20px;
+		margin: 0;
+		padding: 3px;
+		border-radius: 12px;
+		background: var(--muted);
+		cursor: pointer;
+	}
+
+	input::before {
+		content: '';
+		display: block;
+		width: 14px;
+		height: 14px;
+		border-radius: 50%;
+		background: white;
+	}
+
+	input:checked { background: var(--green); }
+	input:checked::before { transform: translateX(14px); }
+	small { display: block; margin-top: 3px; color: var(--muted); font-size: 0.75rem; }
+</style>
+
+<script>
+	const control = document.querySelector<HTMLElement>('[data-cook-mode]')!;
+	const toggle = control.querySelector('input')!;
+	const status = control.querySelector('small')!;
+	let lock: WakeLockSentinel | undefined;
+	let pending = false;
+
+	function unavailable() {
+		toggle.checked = false;
+		status.textContent = 'Screen may sleep. Try again.';
+	}
+
+	async function syncLock() {
+		if (!toggle.checked || document.hidden) {
+			const previous = lock;
+			lock = undefined;
+			status.textContent = 'Keep screen awake';
+			await previous?.release();
+			return;
+		}
+		if (pending || lock) return;
+
+		pending = true;
+		status.textContent = 'Requesting…';
+		try {
+			const acquired = await navigator.wakeLock.request('screen');
+			if (!toggle.checked || document.hidden) {
+				void acquired.release();
+				return;
+			}
+			if (acquired.released) return unavailable();
+
+			lock = acquired;
+			status.textContent = 'Screen will stay awake';
+			acquired.addEventListener('release', () => {
+				if (lock !== acquired) return;
+				lock = undefined;
+				if (!document.hidden) unavailable();
+			});
+		} catch {
+			if (toggle.checked && !document.hidden) unavailable();
+		} finally {
+			pending = false;
+		}
+	}
+
+	if (navigator.wakeLock) {
+		control.hidden = false;
+		toggle.addEventListener('change', syncLock);
+		document.addEventListener('visibilitychange', syncLock);
+	}
+</script>
