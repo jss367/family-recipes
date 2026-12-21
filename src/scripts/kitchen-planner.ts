@@ -7,10 +7,10 @@ const get = <T extends HTMLElement>(id: string) => document.getElementById(id) a
 const pantryInput = get<HTMLInputElement>('pantry-input');
 const search = get<HTMLInputElement>('recipe-search');
 const cards = [...document.querySelectorAll<HTMLElement>('[data-recipe-card]')];
-const filters = [...document.querySelectorAll<HTMLButtonElement>('.filter-button[data-category]')];
+const filterGroups = document.querySelectorAll<HTMLElement>('.catalog-tools .filters');
 const weeklyMenu = get<HTMLDialogElement>('weekly-menu');
 const status = get('planner-status');
-let selectedCategory = 'all';
+
 let menuSignature = '';
 let pantrySignature: string | undefined;
 let groceries: GroceryItem[] = [];
@@ -25,12 +25,16 @@ function element<K extends keyof HTMLElementTagNameMap>(tag: K, text?: string, c
 function renderCatalog() {
 	const pantry = parsePantry(state.pantry);
 	const query = search.value.trim().toLowerCase();
+	const category = document.querySelector<HTMLElement>('.filter-button.active[data-category]')!.dataset.category;
+	const limit = Number(document.querySelector<HTMLElement>('.filter-button.active[data-minutes]')!.dataset.minutes);
 	const ranked = cards.map((card, index) => ({ card, index, match: coverage(byId.get(card.dataset.recipeId!)!.ingredients, pantry) }));
 	if (pantry.length) ranked.sort((a, b) => b.match.score - a.match.score || a.match.missing.length - b.match.missing.length || a.index - b.index);
 	let visibleCount = 0;
 	let matchedCount = 0;
 	for (const { card, match } of ranked) {
-		card.hidden = !`${card.dataset.title} ${card.dataset.tags}`.includes(query) || (selectedCategory !== 'all' && card.dataset.category !== selectedCategory);
+		card.hidden = !`${card.dataset.title} ${card.dataset.tags}`.includes(query)
+			|| (category !== 'all' && card.dataset.category !== category)
+			|| (limit > 0 && Number(card.dataset.minutes) >= limit);
 		if (!card.hidden) { visibleCount++; if (match.matched.length) matchedCount++; }
 		const result = card.querySelector<HTMLElement>('[data-match-result]')!;
 		result.replaceChildren();
@@ -149,23 +153,25 @@ get('pantry-form').addEventListener('submit', (event) => {
 	event.preventDefault();
 	state.pantry = pantryInput.value.trim();
 	saveState();
-	status.textContent = state.pantry ? 'Pantry updated. Your closest recipe matches are below.' : 'Pantry cleared. Showing all recipes.';
+	status.textContent = state.pantry ? 'Pantry updated. Your closest recipe matches are below.' : 'Pantry cleared. Showing recipes in their original order.';
 });
 get('clear-pantry').addEventListener('click', () => {
 	state.pantry = '';
 	saveState();
 	pantryInput.focus();
-	status.textContent = 'Pantry cleared. Showing all recipes.';
+	status.textContent = 'Pantry cleared. Showing recipes in their original order.';
 });
 search.addEventListener('input', renderCatalog);
-filters.forEach((button) => button.addEventListener('click', () => {
-	selectedCategory = button.dataset.category!;
-	filters.forEach((filter) => {
-		filter.classList.toggle('active', filter === button);
-		filter.setAttribute('aria-pressed', String(filter === button));
-	});
-	renderCatalog();
-}));
+filterGroups.forEach((group) => {
+	const filters = group.querySelectorAll<HTMLButtonElement>('.filter-button');
+	filters.forEach((button) => button.addEventListener('click', () => {
+		filters.forEach((filter) => {
+			filter.classList.toggle('active', filter === button);
+			filter.setAttribute('aria-pressed', String(filter === button));
+		});
+		renderCatalog();
+	}));
+});
 get('clear-menu').addEventListener('click', () => {
 	state.menu = [];
 	state.checked = [];

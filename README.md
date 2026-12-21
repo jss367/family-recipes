@@ -42,6 +42,14 @@ Check each batch size after editing a recipe. Keep oven temperatures, pan sizes,
 
 Choose **½×**, **1×**, **2×**, or **3×** on a recipe page to change servings, ingredients, and measured amounts in the directions. Printing uses the selected quantities. Times, temperatures, pan sizes, and recipe notes stay as written.
 
+## Finding and cooking a recipe
+
+Use the **Prep + cook** filters with search, category, or pantry matching. Each limit uses the total minutes on the recipe card. Check the directions for extra soaking or chilling time.
+
+Tap an ingredient or numbered step to check it off. Each list has its own **Reset** button. Checks survive a refresh in the same tab when session storage is available. They are separate from the grocery list and hidden when printing.
+
+Choose **Step by step** to read one direction at a time with the selected batch amounts. Use the buttons, arrow keys, or a horizontal swipe to move between steps. **Step complete** updates the full recipe too. Turn on **Cook mode** before opening the guide to keep the screen awake on supported devices.
+
 ## Pantry and weekly menu
 
 Enter comma-separated pantry ingredients on the home page to rank recipes by the proportion of required ingredients on hand. Open a recipe’s missing-ingredients list to see what else you need. Water, ice, and explicitly optional ingredients are excluded from the ranking. Matching checks ingredient names, not available quantities, and recognizes common varieties and aliases.

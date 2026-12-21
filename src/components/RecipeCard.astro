@@ -15,6 +15,7 @@ const totalTime = recipe.data.prepTime + recipe.data.cookTime;
 	class="recipe-card"
 	data-recipe-card
 	data-recipe-id={recipe.id}
+	data-minutes={totalTime}
 	data-title={recipe.data.title.toLowerCase()}
 	data-category={recipe.data.category.toLowerCase()}
 	data-tags={`${recipe.data.tags.join(' ')} ${recipe.data.ingredients.join(' ')}`.toLowerCase()}

@@ -33,10 +33,19 @@ const plannerRecipes = recipes.map(({ id, data }) => ({
 					<button class="primary-button" type="submit">Match</button>
 				</form>
 				<p id="pantry-help" class="helper-text pantry-help">Separate ingredients with commas. Matches check ingredients, not quantities. Water and optional extras don’t count.</p>
-				<div class="filters" aria-label="Filter by category">
+				<div class="filters" role="group" aria-label="Filter by category">
 					<button class="filter-button active" type="button" data-category="all" aria-pressed="true">All recipes</button>
 					{categories.map((category) => (
 						<button class="filter-button" type="button" data-category={category.toLowerCase()} aria-pressed="false">{category}</button>
+					))}
+				</div>
+				<div class="filters time-filters" role="group" aria-label="Filter by prep and cook time">
+					<span class="helper-text">Prep + cook</span>
+					<button class="filter-button active" type="button" data-minutes="0" aria-pressed="true">Any time</button>
+					{[20, 30, 60].map((minutes) => (
+						<button class="filter-button" type="button" data-minutes={minutes} aria-pressed="false">
+							{minutes === 60 ? 'Under 1 hour' : `Under ${minutes} min`}
+						</button>
 					))}
 				</div>
 			</div>
@@ -46,7 +55,7 @@ const plannerRecipes = recipes.map(({ id, data }) => ({
 			<div class="recipe-grid" id="recipe-grid">
 				{recipes.map((recipe) => <RecipeCard recipe={recipe} />)}
 			</div>
-			<p class="empty-state" id="empty-state" hidden>No recipes match that search.</p>
+			<p class="empty-state" id="empty-state" hidden>No recipes match. Try a different search or loosen a filter.</p>
 		</div>
 	</section>
 	<KitchenPlanner />
@@ -54,3 +63,12 @@ const plannerRecipes = recipes.map(({ id, data }) => ({
 	<script is:inline id="planner-data" type="application/json" set:html={JSON.stringify(plannerRecipes).replace(/</g, '\\u003c')} />
 	<script>import '../scripts/kitchen-planner';</script>
 </BaseLayout>
+
+<style>
+	.time-filters { align-items: center; }
+	.time-filters span { margin-right: 4px; font-weight: 600; }
+	@media (max-width: 540px) {
+		.time-filters { display: grid; grid-template-columns: repeat(2, 1fr); }
+		.time-filters span { grid-column: 1 / -1; }
+	}
+</style>

@@ -266,3 +266,22 @@ button:disabled { opacity: 0.5; cursor: default; }
 .batch-size { color: var(--muted); font-size: 0.8rem; }
 .batch-size select { margin-left: 4px; padding: 6px; font: inherit; color: var(--green); background: var(--white); border: 1px solid var(--line); border-radius: 4px; }
 .batch-note { margin-bottom: 24px; }
+
+/* Cooking checklists */
+.checklist-heading { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 18px; }
+.checklist-heading h2 { margin: 0; }
+.recipe-check { display: flex; align-items: flex-start; gap: 10px; cursor: pointer; }
+.recipe-check input { flex-shrink: 0; width: 19px; height: 19px; margin: 0; accent-color: var(--green); cursor: pointer; }
+.method .recipe-check input { margin-top: 4px; }
+.ingredients li:has(.recipe-check) { padding: 0; }
+.ingredients .recipe-check { padding-block: 11px; }
+@media screen {
+	.recipe-actions { column-gap: 16px; }
+	.recipe-check input:checked + span { text-decoration: line-through; color: var(--muted); }
+	.method .recipe-check { padding-block: 8px; }
+	.method li:has(.recipe-check) { margin-bottom: 2px; }
+}
+@media print {
+	.checklist-heading button, .recipe-check input { display: none; }
+	.recipe-check { display: block; }
+}

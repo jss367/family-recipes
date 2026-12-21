@@ -2,6 +2,7 @@
 import { ArrowLeft, Clock, Printer, Users } from '@lucide/astro';
 import { getCollection } from 'astro:content';
 import CookMode from '../../components/CookMode.astro';
+import StepGuide from '../../components/StepGuide.astro';
 import { methodHtml } from '../../lib/method';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 
@@ -42,6 +43,7 @@ const cookLabel = recipe.data.category === 'Shakes' ? 'Blend' : 'Cook';
 			<span><Clock size={17} aria-hidden="true" /> Ready in {totalTime} minutes</span>
 			<span><Users size={17} aria-hidden="true" /> <span data-scale aria-live="polite">{recipe.data.servings} {recipe.data.servings === 1 ? 'serving' : 'servings'}</span></span>
 			<CookMode />
+			<StepGuide title={recipe.data.title} />
 			<label class="batch-size" hidden>Batch size
 				<select>
 					<option value="0.5">½×</option>
@@ -66,10 +68,10 @@ const cookLabel = recipe.data.category === 'Shakes' ? 'Blend' : 'Cook';
 				{recipe.data.ingredientGroups.length ? recipe.data.ingredientGroups.map((group) => (
 					<section class="ingredient-group">
 						<h3>{group.heading}</h3>
-						<ul>{group.items.map((ingredient) => <li data-scale>{ingredient}</li>)}</ul>
+						<ul>{group.items.map((ingredient) => <li><span data-scale>{ingredient}</span></li>)}</ul>
 					</section>
 				)) : <ul>
-					{recipe.data.ingredients.map((ingredient) => <li data-scale>{ingredient}</li>)}
+					{recipe.data.ingredients.map((ingredient) => <li><span data-scale>{ingredient}</span></li>)}
 				</ul>}
 			</aside>
 			<section class="method prose">
