@@ -43,7 +43,7 @@ ingredients:
 ## Method
 
 1. **Soak** the **chickpeas**{dried chickpeas} in cold water with **baking soda**{=1/2 tsp} for 8 hours or overnight. Drain and rinse.
-2. Put the soaked chickpeas in a medium saucepan with the remaining **baking soda**{=1/2 tsp} and **water**{=6 cups}. Bring to a boil over medium-high heat, cover, and keep at a rapid simmer for 30 minutes.
+2. Put the soaked chickpeas in a medium saucepan. Add **baking soda**{=1/2 tsp} and **water**{=6 cups}. Bring to a boil over medium-high heat, cover, and keep at a rapid simmer for 30 minutes.
 3. Uncover, add **kosher salt**{=1 tsp}, and cook 10 to 15 minutes more, until the chickpeas are very soft and mash easily. Drain well.
 4. Blend the hot chickpeas in a food processor for 1 to 2 minutes until smooth, scraping down the sides as needed.
 5. Add the **tahini**, **lemon juice**, **garlic**{garlic:1}, **cumin**, **kosher salt**{=1 heaping tsp}, and **black pepper**. With the processor running, stream in the **ice water** 1 tablespoon at a time. Check the texture at the low end of the range and add more if you want it looser. Taste and adjust the salt, garlic, cumin, and lemon juice.

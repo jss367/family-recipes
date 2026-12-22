@@ -36,6 +36,8 @@ Bold the ingredient when you use it, as in `Whisk the **cornstarch** into the **
 - `**water**{=5 tbsp}` gives the portion used in this step. Check that all portions add up to the listed total.
 - `**salt**{-}` leaves out the amount, for example when adding a pinch before measuring the rest.
 
+When you split one measurement, tell the cook to measure the total first. Give the first portion or say “half,” then refer to the rest without making the cook measure again. For example, `Measure out the **cold water**. Use **water from the cup**{=5 tbsp} for the slurry. Heat the remaining **water**{-}.` Keep individual amounts when the portions are measured separately, such as a topping listed under its own heading.
+
 Check each batch size after editing a recipe. Keep oven temperatures, pan sizes, cooking times, and per-serving instructions in plain text.
 
 ## Batch size
