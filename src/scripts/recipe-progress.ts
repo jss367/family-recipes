@@ -79,6 +79,13 @@ function showStep(index: number) {
 	next.querySelector('svg')!.style.display = last ? 'none' : '';
 }
 
+function advance() {
+	if (current === steps.length - 1) {
+		current = -1;
+		dialog.close();
+	} else showStep(current + 1);
+}
+
 start.hidden = !steps.length;
 progress.max = steps.length;
 start.addEventListener('click', () => {
@@ -90,14 +97,10 @@ complete.addEventListener('change', () => {
 	const { input } = steps[current];
 	input.checked = complete.checked;
 	input.dispatchEvent(new Event('change', { bubbles: true }));
+	if (complete.checked) advance();
 });
 previous.addEventListener('click', () => showStep(current - 1));
-next.addEventListener('click', () => {
-	if (current === steps.length - 1) {
-		current = -1;
-		dialog.close();
-	} else showStep(current + 1);
-});
+next.addEventListener('click', advance);
 dialog.addEventListener('keydown', (event) => {
 	if (event.key === 'ArrowLeft') showStep(current - 1);
 	if (event.key === 'ArrowRight') showStep(current + 1);

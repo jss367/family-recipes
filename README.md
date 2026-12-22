@@ -50,7 +50,7 @@ Use the **Prep + cook** filters with search, category, or pantry matching. Each 
 
 Tap an ingredient or numbered step to check it off. Each list has its own **Reset** button. Checks survive a refresh in the same tab when session storage is available. They are separate from the grocery list and hidden when printing.
 
-Choose **Step by step** to read one direction at a time with the selected batch amounts. Use the buttons, arrow keys, or a horizontal swipe to move between steps. **Step complete** updates the full recipe too. Turn on **Cook mode** before opening the guide to keep the screen awake on supported devices.
+Choose **Step by step** to read one direction at a time with the selected batch amounts. Checking **Step complete** marks the step on the full recipe and advances to the next step. Checking the last step closes the guide. Unchecking a step keeps you on it. Use the buttons, arrow keys, or a horizontal swipe to move between steps without changing your checkmarks. Turn on **Cook mode** before opening the guide to keep the screen awake on supported devices.
 
 ## Pantry and weekly menu
 
