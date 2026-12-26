@@ -1,8 +1,8 @@
 ---
 title: Dosa
 description: Thin, crisp dosas made with ready-to-cook batter. Serve them straight from the pan with coconut chutney or sambar.
-image: /images/dosa.jpg
-imageAlt: Two golden dosas rolled up on a banana leaf with chutneys alongside
+image: /images/dosa-illustration.jpg
+imageAlt: Illustration of a golden dosa folded on a banana leaf beside two bowls of chutney
 category: Breakfast
 tags:
   - South Indian
@@ -30,5 +30,3 @@ ingredients:
 6. Lower the heat to medium-low before spreading the next dosa. Wipe away any pools of oil with a folded paper towel held in tongs. A thin film is enough, so you can skip adding more oil on the next round.
 
 > If the batter sets before you finish the first circle, take the pan off the heat for 30 seconds before the next dosa. If the batter slides around under the ladle, wipe off more oil.
-
-[Photo by Prakrutim](https://commons.wikimedia.org/wiki/File:Dosa_Classic.jpg), resized under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
