@@ -1,0 +1,8 @@
+Asset: public/images/dosa.jpg
+Generated with the built-in image generation tool.
+Illustrative recipe photograph; not a photograph of a tested dish.
+
+Style references: existing Dosa illustration, homemade hummus and dal tadka recipe photography.
+
+Prompt:
+Replace the first image, a flat graphic of a folded dosa, with an authentic photorealistic landscape 3:2 food photograph for this same home family cookbook. The second and third images are ONLY style references: match the existing cookbook's natural soft side window light, warm dark wooden table, slightly rustic matte dishes, close 45-degree three-quarter overhead camera angle, realistic textures, warm restrained tones. The food should be plain South Indian dosa made at home from prepared rice/lentil batter and a little ghee: one thin, approximately 8-inch round dosa folded neatly in half, crisp golden-brown mottled underside outward with authentic irregular tiny lacy holes, thin crisp fringe and a softer pale edge, not a thick pancake, not naan, not a stuffed masala dosa. Optionally a second half-folded dosa tucked behind it. Serve on a simple cream speckled ceramic plate with a small genuine green banana leaf under the dosa, with a small shallow bowl of pale coconut chutney with black mustard seeds and curry leaf and a small bowl of reddish-brown vegetable sambar at the back of the plate. Subtle natural linen cloth on wooden surface, no additional distracting food, no stylized illustration, no vector texture, no lettering, no watermark, no border. Close centered appetizing composition, main dosa fills most of frame but preserves enough context at edges for recipe card crop. High-quality realistic cookbook food photograph.

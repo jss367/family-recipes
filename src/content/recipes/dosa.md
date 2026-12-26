@@ -1,8 +1,8 @@
 ---
 title: Dosa
 description: Thin, crisp dosas made with ready-to-cook batter. Serve them straight from the pan with coconut chutney or sambar.
-image: /images/dosa-illustration.jpg
-imageAlt: Illustration of a golden dosa folded on a banana leaf beside two bowls of chutney
+image: /images/dosa.jpg
+imageAlt: Golden folded dosas on a banana leaf with coconut chutney and sambar
 category: Breakfast
 tags:
   - South Indian
