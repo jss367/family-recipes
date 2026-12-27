@@ -2,7 +2,7 @@
 title: ProtiDiet Hot Chocolate
 description: Use milk for a creamier hot chocolate or water for a lighter cup.
 image: /images/protidiet-hot-chocolate.jpg
-imageAlt: Frothy hot chocolate in a speckled ceramic mug on a wooden counter
+imageAlt: Steaming hot chocolate in a charcoal ceramic mug with a spoon on a linen napkin
 category: Drinks
 tags:
   - hot cocoa
