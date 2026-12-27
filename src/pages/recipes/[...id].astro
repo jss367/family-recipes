@@ -13,6 +13,8 @@ export async function getStaticPaths() {
 
 const { recipe } = Astro.props;
 if (!recipe.rendered) throw new Error(`Missing directions for ${recipe.id}`);
+const choices = recipe.data.ingredientChoice;
+const phrase = choices?.join(' or ');
 const method = methodHtml(recipe.rendered.html, recipe.data.ingredients);
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const totalTime = recipe.data.prepTime + recipe.data.cookTime;
@@ -62,6 +64,17 @@ const cookLabel = recipe.data.category === 'Shakes' ? 'Blend' : 'Cook';
 			Times, pan sizes, and recipe notes are for the original batch. Adjust pans as needed and check for doneness.
 			<span hidden data-egg-tip>For half an egg, beat one egg and use half.</span>
 		</p>
+		{choices && (
+			<fieldset class="ingredient-choice" data-phrase={phrase} hidden>
+				<legend>Make it with</legend>
+				{choices.map((choice, index) => (
+					<label>
+						<input type="radio" name="ingredient-choice" value={choice} checked={index === 0} />
+						<span>{choice}</span>
+					</label>
+				))}
+			</fieldset>
+		)}
 		<div class="recipe-content">
 			<aside class="ingredients">
 				<h2>Ingredients</h2>
@@ -75,7 +88,7 @@ const cookLabel = recipe.data.category === 'Shakes' ? 'Blend' : 'Cook';
 				</ul>}
 			</aside>
 			<section class="method prose">
-				<Fragment set:html={method} />
+				<Fragment set:html={phrase ? method.replaceAll(phrase, '<span data-choice>$&</span>') : method} />
 			</section>
 		</div>
 	</article>
@@ -88,11 +101,19 @@ const cookLabel = recipe.data.category === 'Shakes' ? 'Blend' : 'Cook';
 	const id = document.querySelector<HTMLElement>('[data-menu-recipe]')!.dataset.menuRecipe!;
 
 	const picker = document.querySelector<HTMLSelectElement>('.batch-size select')!;
+	const choice = document.querySelector<HTMLFieldSetElement>('.ingredient-choice');
 	const amounts = Array.from(document.querySelectorAll<HTMLElement>('[data-scale]'),
 		element => ({ element, original: element.textContent! }));
 	function updateBatch() {
 		const factor = Number(picker.value);
-		for (const { element, original } of amounts) element.textContent = scaleText(original, factor);
+		const selected = choice?.querySelector<HTMLInputElement>('input:checked')?.value;
+		for (const { element, original } of amounts) {
+			const text = selected ? original.replace(choice!.dataset.phrase!, selected) : original;
+			element.textContent = scaleText(text, factor);
+		}
+		if (selected) {
+			document.querySelectorAll('[data-choice]').forEach(node => node.textContent = selected);
+		}
 		document.querySelector<HTMLElement>('.batch-note')!.hidden = factor === 1;
 		document.querySelector<HTMLElement>('[data-egg-tip]')!.hidden = factor !== 0.5 ||
 			!amounts.some(({ element }) => /\b1\/2 (?:large )?eggs?\b/.test(element.textContent!));
@@ -100,6 +121,10 @@ const cookLabel = recipe.data.category === 'Shakes' ? 'Blend' : 'Cook';
 	function restoreBatch() {
 		if (state.menu.includes(id)) picker.value = String(state.batches[id] ?? 1);
 		updateBatch();
+	}
+	if (choice) {
+		choice.addEventListener('change', updateBatch);
+		choice.hidden = false;
 	}
 	picker.addEventListener('change', () => {
 		if (state.menu.includes(id)) {
@@ -113,3 +138,17 @@ const cookLabel = recipe.data.category === 'Shakes' ? 'Blend' : 'Cook';
 	restoreBatch();
 	picker.parentElement!.hidden = false;
 </script>
+
+<style>
+	.ingredient-choice { display: flex; gap: 4px; margin: 0 0 22px; padding: 0; border: 0; }
+	.ingredient-choice legend { margin-bottom: 8px; padding: 0; font-weight: 700; }
+	.ingredient-choice label { position: relative; cursor: pointer; }
+	.ingredient-choice input { position: absolute; opacity: 0; }
+	.ingredient-choice span {
+		display: block; min-width: 100px; padding: 11px 20px; border-radius: 6px;
+		text-align: center; text-transform: capitalize; font-weight: 600; background: var(--soft);
+	}
+	.ingredient-choice input:checked + span { background: var(--green); color: white; }
+	.ingredient-choice input:focus-visible + span { outline: 2px solid var(--ink); outline-offset: 2px; }
+	@media print { .ingredient-choice { display: none; } }
+</style>

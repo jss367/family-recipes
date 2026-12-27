@@ -16,6 +16,7 @@ const recipes = defineCollection({
 		servings: z.number().int().positive(),
 		author: z.string().optional(),
 		dateAdded: z.coerce.date(),
+		ingredientChoice: z.tuple([z.string(), z.string()]).optional(),
 		ingredients: z.union([
 			z.array(z.string().min(1)).min(1),
 			z.array(z.object({
