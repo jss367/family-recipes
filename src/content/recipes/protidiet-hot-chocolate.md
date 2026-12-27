@@ -24,6 +24,8 @@ ingredients:
 
 1. Measure the **milk or water**. Put the **ProtiDiet hot chocolate mix** in a large microwave-safe mug.
 2. Stir in a splash of the cold milk or water to make a smooth paste. Gradually stir in the rest, scraping the bottom of the mug to loosen any lumps.
-3. Remove the spoon and microwave on high for 45 seconds. Stir, then microwave in 15-second bursts, stirring between each, until steaming. Stop before the milk or water boils.
+3. For one mug, remove the spoon and microwave on high for 45 seconds. Stir, then microwave in 15-second bursts, stirring between each, until steaming. Stop before the milk or water boils.
 
-> For multiple servings, divide the ingredients evenly among mugs and heat one mug at a time.
+> **Two mugs:** Divide the ingredients evenly between two microwave-safe mugs and mix as above. Remove the spoons and microwave both mugs together on high for 90 seconds. Stir each drink and swap the mugs’ positions. Continue in 15–30-second bursts, stirring between bursts, until both drinks are steaming.
+>
+> **Three or more servings:** Mix the whole batch in a saucepan or a large microwave-safe measuring cup. Heat the saucepan over medium-low heat, stirring often, or microwave the measuring cup in 30-second bursts, stirring after each. Once the hot chocolate is steaming, pour it into mugs.
