@@ -1,7 +1,7 @@
 // Keep recipe units, ranges and package sizes intact. Grocery totals use different units.
 const number = String.raw`(?:\d+ \d+\/\d+|\d+\/\d+|\d+(?:\.\d+)?)`;
 const measure = new RegExp(
-	String.raw`^(?:(?:scant|about|generous|up to) )?${number}(?: to ${number})?(?:-inch piece| (?:\([^)]+\) )?(?:cans?|blocks?)| (?:small |large |medium )?(?:garlic )?(?:heads?|pieces?|cloves?|stalks?|fillets?|sticks?|blocks?|slices?|sheets?|sprigs?|scoops?|handfuls?|pinches|pinch|strips?|bunches|bunch)| (?:packed |heaping )?(?:cups?|teaspoons?|tablespoons?|tsp|tbsp|ounces?|grams?|oz|lb)|g| (?:small|large|medium))?\b`, 'i'
+	String.raw`^(?:(?:scant|about|generous|up to) )?${number}(?: to ${number})?(?:-inch piece| (?:\([^)]+\) )?(?:cans?|blocks?|packets?)| (?:small |large |medium )?(?:garlic )?(?:heads?|pieces?|cloves?|stalks?|fillets?|sticks?|blocks?|slices?|sheets?|sprigs?|scoops?|handfuls?|pinches|pinch|strips?|bunches|bunch)| (?:packed |heaping )?(?:cups?|teaspoons?|tablespoons?|tsp|tbsp|ounces?|grams?|oz|lb)|g| (?:small|large|medium))?\b`, 'i'
 );
 const plural: Record<string, string> = {
 	box: 'boxes', tube: 'tubes', package: 'packages', chili: 'chilies', chile: 'chiles',
@@ -9,7 +9,7 @@ const plural: Record<string, string> = {
 	egg: 'eggs', onion: 'onions', pepper: 'peppers', potato: 'potatoes', cucumber: 'cucumbers',
 	apple: 'apples', shallot: 'shallots', avocado: 'avocados', pod: 'pods', banana: 'bananas', carrot: 'carrots',
 	cup: 'cups', teaspoon: 'teaspoons', tablespoon: 'tablespoons', ounce: 'ounces', gram: 'grams',
-	can: 'cans', head: 'heads', piece: 'pieces', clove: 'cloves', stalk: 'stalks', fillet: 'fillets',
+	packet: 'packets', can: 'cans', head: 'heads', piece: 'pieces', clove: 'cloves', stalk: 'stalks', fillet: 'fillets',
 	stick: 'sticks', block: 'blocks', slice: 'slices', sheet: 'sheets', sprig: 'sprigs', scoop: 'scoops',
 	handful: 'handfuls', pinch: 'pinches', bunch: 'bunches', leaf: 'leaves', lime: 'limes', lemon: 'lemons',
 };

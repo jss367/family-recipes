@@ -13,6 +13,7 @@ test('directions use the matching ingredient, including repeated names and divid
 test('measurements keep ranges, counts, and original units', () => {
 	assert.equal(ingredientAmount('2 1/8 teaspoons vegetable base'), '2 1/8 tsp');
 	assert.equal(ingredientAmount('1/3 to 1/2 cup water'), '1/3 to 1/2 cup');
+	assert.equal(ingredientAmount('1 packet hot chocolate mix'), '1 packet');
 	assert.equal(ingredientAmount('3 garlic cloves, chopped'), '3 cloves');
 	assert.equal(ingredientAmount('2 (15-oz) cans white beans'), '2 cans, 15 oz each');
 	assert.equal(ingredientAmount('1 tablespoon plus 1 teaspoon lime juice'), '1 tbsp plus 1 tsp');
@@ -22,6 +23,7 @@ test('batch changes scale amounts without scaling package sizes, times, or per-s
 	for (const [original, doubled] of [
 		['1/2 cup', '1 cup'], ['1 1/2 cups', '3 cups'], ['1/3 to 1/2 cup', '2/3 to 1 cup'],
 		['1 (15 oz) can beans', '2 (15 oz) cans beans'], ['2 cans, 15 oz each', '4 cans, 15 oz each'],
+		['1 packet hot chocolate mix', '2 packets hot chocolate mix'],
 		['2 fillets (about 6 oz each)', '4 fillets (about 6 oz each)'],
 		['12 oz chocolate (60% to 70% cacao)', '24 oz chocolate (60% to 70% cacao)'],
 		['250g beans, soaked 6 to 8 hours', '500g beans, soaked 6 to 8 hours'],
